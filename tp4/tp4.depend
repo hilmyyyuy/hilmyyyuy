@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1760359430 source:f:\code\tp4\main.cpp
+	<iostream>
+	"list.h"
+
+1760359730 f:\code\tp4\list.h
+	<iostream>
+
+1760360230 source:f:\code\tp4\list.cpp
+	"list.h"
+

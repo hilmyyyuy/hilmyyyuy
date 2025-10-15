@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<results version="2">
+    <cppcheck version="2.16.0" />
+    <errors>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="main.cpp" line="1" column="0" />
+        </error>
+        <error id="missingIncludeSystem" severity="information" msg="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results." verbose="Include file: &lt;iostream&gt; not found. Please note: Cppcheck does not need standard library headers to get proper results.">
+            <location file="list.h" line="4" column="0" />
+        </error>
+        <error id="syntaxError" severity="error" msg="Code &apos;using namespace std&apos; is invalid C code." verbose="Code &apos;using namespace std&apos; is invalid C code.: Use --std, -x or --language to enforce C++. Or --cpp-header-probe to identify C++ headers via the Emacs marker." file0="list.h">
+            <location file="list.h" line="5" column="1" />
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;insertAfter&apos; is never used." verbose="The function &apos;insertAfter&apos; is never used." cwe="561">
+            <location file="list.cpp" line="15" column="0" />
+            <symbol>insertAfter</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;deleteLast&apos; is never used." verbose="The function &apos;deleteLast&apos; is never used." cwe="561">
+            <location file="list.cpp" line="22" column="0" />
+            <symbol>deleteLast</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;deleteAfter&apos; is never used." verbose="The function &apos;deleteAfter&apos; is never used." cwe="561">
+            <location file="list.cpp" line="38" column="0" />
+            <symbol>deleteAfter</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;searchInfo&apos; is never used." verbose="The function &apos;searchInfo&apos; is never used." cwe="561">
+            <location file="list.cpp" line="46" column="0" />
+            <symbol>searchInfo</symbol>
+        </error>
+        <error id="checkersReport" severity="information" msg="Active checkers: There was critical errors (use --checkers-report=&lt;filename&gt; to see details)" verbose="Active checkers: There was critical errors (use --checkers-report=&lt;filename&gt; to see details)" />
+    </errors>
+</results>

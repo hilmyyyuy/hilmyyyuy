@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1760498038 source:f:\code\sll\main.cpp
+	<iostream>
+	<string>
+	"sll.h"
+
+1760493744 f:\code\sll\sll.h
+	<string>
+	<iostream>
+
+1760493148 source:f:\code\sll\sll.cpp
+	"sll.h"
+
